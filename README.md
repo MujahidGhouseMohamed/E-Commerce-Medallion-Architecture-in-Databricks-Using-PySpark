@@ -144,6 +144,8 @@ ecommerce-medallion-pyspark/
 │   └── 03_gold_star_schema.py
 |   └── 04_analytics.py
 ├── airflow/
+|   └── scripts
+|   |    └── pysql.py
 │   └── dags/
 │       └── databricks_pyspark_medallion_etl.py              # Source CSV files
 └── README.md
